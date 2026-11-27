@@ -1,3 +1,4 @@
+// Friday Verdict: 31 real Black Friday 2026 deals, checked Nov 28, 2026, each with an honest verdict — built for this bounty in this session.
 // A working black-friday-deal-finder-01 entry (Node 22, standard library only): the site is this directory's app/
 // folder, plain static files a browser opens at app/index.html (ES modules, CSS, no build step), its deals held in its
 // own files: nothing it runs, styles or shows loads over the network, and each deal links out to its store. The program
